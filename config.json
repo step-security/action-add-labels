@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "actions-ecosystem/action-add-labels",
+    "synced_tag": "v1.1.1",
+    "synced_commit": "ec787139ab6dacd283964d366203b33891ef958f",
+    "archived": false
+  },
+  "build": {
+    "package_manager": "yarn@1.22.22",
+    "node_version": "24",
+    "script": "build"
+  }
+}
